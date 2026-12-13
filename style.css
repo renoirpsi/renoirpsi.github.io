@@ -1,0 +1,56 @@
+:root{--azul:#1e3a8a;--azul-escuro:#162a66;--texto:#1f2937;--cinza:#4b5563;--fundo:#f9fafb;--borda:#dbeafe}
+*{box-sizing:border-box}
+body{margin:0;font-family:Roboto,system-ui,sans-serif;color:var(--texto);line-height:1.65;font-size:1.05rem}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;color:var(--azul);line-height:1.3}
+h1{font-size:2.2rem}h2{font-size:1.7rem;margin-top:0}h3{font-size:1.25rem}
+a{color:var(--azul)}a:hover,a:focus{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.container{max-width:960px;margin:0 auto;padding:0 1rem}
+.skip-link{position:absolute;left:1rem;top:-4rem;background:var(--azul);color:#fff;padding:.6rem 1rem;z-index:10}
+.skip-link:focus{top:1rem;color:#fff}
+.site-header{background:#fff;border-bottom:2px solid var(--borda);padding:1rem 0}
+.header-inner{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:.8rem;align-items:center}
+.brand-mark{width:3.5rem;height:3.5rem;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:700}
+.brand-name{font-family:Merriweather,serif;font-weight:700;color:var(--azul);margin:0;font-size:1.2rem}
+.brand-role{margin:0;color:var(--cinza);font-size:.95rem}
+.nav-list{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0}
+.nav-list a{display:block;padding:.5rem .7rem;border-radius:.4rem;text-decoration:none;font-weight:500}
+.nav-list a:hover{background:#eff6ff}
+main section{padding:2.5rem 0}
+main section:nth-child(even){background:var(--fundo)}
+.hero{background:var(--azul);color:#fff;padding:3rem 0}
+.hero h1{color:#fff}
+.hero-lead{font-size:1.25rem}
+.hero-quote{font-style:italic}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.button{display:inline-block;padding:.7rem 1.1rem;border-radius:.5rem;text-decoration:none;font-weight:700}
+.button-primary{background:#fff;color:var(--azul)}
+.button-secondary{background:transparent;color:#fff;border:2px solid #fff}
+.button-whatsapp{background:#15803d;color:#fff}
+.recados-list{list-style:none;padding:0}
+.recados-list li{background:#fff;border-left:5px solid var(--azul);padding:1rem;margin-bottom:.8rem}
+.sobre-grid{display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:start}
+.sobre-grid img{width:100%;height:auto;border-radius:.6rem}
+.texto-longo{max-width:760px}
+.depoimentos-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.depoimentos-grid blockquote{background:#fff;border:1px solid var(--borda);border-radius:.6rem;padding:1.2rem;margin:0}
+.depoimentos-grid footer{text-align:right;color:var(--cinza);margin-top:.8rem}
+form{max-width:640px;background:#fff;border:1px solid var(--borda);border-radius:.6rem;padding:1.5rem}
+form div{margin-bottom:1rem}
+label{display:block;font-weight:500;margin-bottom:.3rem}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;padding:.7rem;border:2px solid #9ca3af;border-radius:.4rem;font:inherit}
+fieldset{border:1px solid var(--borda);border-radius:.4rem;padding:1rem;margin-bottom:1rem}
+fieldset label{display:flex;gap:.5rem;align-items:center;font-weight:400;margin-bottom:.5rem}
+.lgpd{font-size:.95rem;color:var(--cinza)}
+button[type=submit]{background:var(--azul);color:#fff;border:0;padding:.8rem 1.4rem;border-radius:.5rem;font-size:1rem;font-weight:700;cursor:pointer}
+button[type=submit]:hover{background:var(--azul-escuro)}
+.site-footer{background:var(--azul);color:#fff;padding:2rem 0}
+.site-footer a{color:#fff}
+@media(max-width:700px){.sobre-grid{grid-template-columns:1fr}.depoimentos-grid{grid-template-columns:1fr}h1{font-size:1.8rem}}
+
+.hero-eyebrow{font-weight:700;letter-spacing:.02rem}
+details{border:1px solid var(--borda);border-radius:.5rem;padding:.8rem 1rem;margin-bottom:.7rem;background:#fff}
+details summary{cursor:pointer;font-weight:700;color:var(--azul)}
+select{width:100%;padding:.7rem;border:2px solid #9ca3af;border-radius:.4rem;font:inherit}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
