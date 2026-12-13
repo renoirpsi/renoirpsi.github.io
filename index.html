@@ -222,13 +222,8 @@
       <h2 id="titulo-contato">Pré-agendamento e contato</h2>
       <p><strong>Presencial:</strong> Jitirana Espaço Terapêutico, R. Cel. João Medeiros, 1856, Lagoa Nova, Natal/RN, CEP 59077-000. Sessões de 50 minutos.</p>
       <p><strong>Em crise, este site não é emergência.</strong> Ligue 192, SAMU, ou 188, CVV, 24 horas.</p>
-      <p>Preencha o formulário. Sua mensagem será enviada para o e-mail renoirpsi@gmail.com. Você também pode falar diretamente no <a href="https://whats.link/renoirpsi" target="_blank" rel="noopener noreferrer">WhatsApp</a> ou pelo <a href="mailto:renoirpsi@gmail.com">e-mail renoirpsi@gmail.com</a>.</p>
-      <form action="https://formsubmit.co/renoirpsi@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="Pré-agendamento — site renoirpsi.com.br">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://renoirpsi.com.br/obrigado.html">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p>Preencha o formulário e envie pelo WhatsApp, com a mensagem já pronta. Você também pode falar diretamente no <a href="https://whats.link/renoirpsi" target="_blank" rel="noopener noreferrer">WhatsApp</a> ou pelo <a href="mailto:renoirpsi@gmail.com">e-mail renoirpsi@gmail.com</a>.</p>
+      <form id="formulario-contato">
         <div>
           <label for="nome">Nome</label>
           <input type="text" id="nome" name="nome" required autocomplete="name">
@@ -256,8 +251,8 @@
           <p class="lgpd" id="mensagem-ajuda">Conte em poucas linhas o que você procura, sem detalhes sensíveis. Isso a gente conversa na primeira sessão. Para palestra, informe data, cidade, local, público estimado e objetivo do evento.</p>
           <textarea id="mensagem" name="mensagem" rows="4" aria-describedby="mensagem-ajuda"></textarea>
         </div>
-        <p class="lgpd">Ao enviar, você concorda que seus dados, enviados por um serviço de formulário, sejam usados apenas para responder ao seu contato, conforme a Lei Geral de Proteção de Dados (LGPD).</p>
-        <button type="submit">Enviar mensagem</button>
+        <p class="lgpd">Ao enviar, o WhatsApp abre com a sua mensagem pronta para você revisar e enviar. Nada fica armazenado neste site.</p>
+        <button type="submit">Enviar pelo WhatsApp</button>
       </form>
     </div>
   </section>
@@ -271,5 +266,25 @@
     <p><a href="https://www.instagram.com/renoirpsi/" target="_blank" rel="noopener noreferrer">Instagram @renoirpsi</a> · <a href="mailto:renoirpsi@gmail.com">renoirpsi@gmail.com</a></p>
   </div>
 </footer>
+<script>
+document.getElementById('formulario-contato').addEventListener('submit', function (evento) {
+  evento.preventDefault();
+  var nome = document.getElementById('nome').value.trim();
+  var telefone = document.getElementById('telefone').value.trim();
+  var interesse = document.getElementById('interesse').value;
+  var preferencia = document.getElementById('preferencia').value.trim();
+  var mensagem = document.getElementById('mensagem').value.trim();
+  var linhas = [
+    'Olá, Renoir. Meu nome é ' + nome + '.',
+    'Interesse: ' + interesse + '.',
+    'Meu WhatsApp ou telefone: ' + telefone + '.'
+  ];
+  if (preferencia) { linhas.push('Preferência de dia e horário: ' + preferencia + '.'); }
+  if (mensagem) { linhas.push('Mensagem: ' + mensagem); }
+  linhas.push('Enviado pelo formulário do site renoirpsi.com.br.');
+  var url = 'https://wa.me/5584988559734?text=' + encodeURIComponent(linhas.join('\n'));
+  window.open(url, '_blank', 'noopener');
+});
+</script>
 </body>
 </html>
