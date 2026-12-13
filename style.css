@@ -60,3 +60,36 @@ select{width:100%;padding:.7rem;border:2px solid #9ca3af;border-radius:.4rem;fon
 .hero-destaques{font-size:1.05rem}
 .sobre-texto{max-width:760px}
 @media(max-width:700px){.hero-grid{grid-template-columns:1fr}.hero-foto{justify-self:start;max-width:340px}}
+
+/* Refinamento visual: azul lápis-lazúli profundo, dourado discreto, cartões com sombra suave */
+:root{--dourado:#c9a227;--dourado-claro:#e7c65a}
+body{background:#fff}
+.site-header{position:sticky;top:0;z-index:5;box-shadow:0 6px 24px rgba(22,42,102,.10);border-bottom:3px solid var(--dourado)}
+.brand-mark{background:linear-gradient(145deg,#2563eb,var(--azul-escuro));box-shadow:0 0 0 3px #fff,0 0 0 5px var(--dourado)}
+.brand-name{font-size:1.35rem}
+.nav-list a{border-radius:999px}
+.nav-list a:hover{background:#eff6ff;color:var(--azul-escuro)}
+main section{padding:3.2rem 0}
+main section:nth-child(even){background:linear-gradient(180deg,#f8fafc,#eef4ff)}
+h2{font-size:1.9rem}
+h2::after{content:"";display:block;width:72px;height:4px;border-radius:999px;background:linear-gradient(90deg,var(--dourado),var(--dourado-claro));margin-top:.55rem}
+.hero{background:radial-gradient(circle at 85% 15%,rgba(231,198,90,.28),transparent 34%),linear-gradient(135deg,#101f4d 0%,var(--azul) 55%,#2450b8 100%);padding:4.2rem 0}
+.hero h1{font-size:2.75rem;line-height:1.18;margin:.6rem 0 1rem}
+.hero-eyebrow{color:var(--dourado-claro);text-transform:uppercase;letter-spacing:.08em;font-size:.92rem}
+.hero-lead{font-size:1.35rem}
+.hero-destaques{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.55rem 1rem;display:inline-block}
+.hero-quote{border-left:4px solid var(--dourado);padding-left:1rem;font-size:1.08rem}
+.hero-foto{border:4px solid rgba(255,255,255,.9);outline:2px solid var(--dourado);border-radius:1.4rem;box-shadow:0 28px 60px rgba(0,0,0,.45)}
+.button{border-radius:999px;padding:.8rem 1.25rem;box-shadow:0 10px 24px rgba(22,42,102,.22);transition:transform .15s ease,box-shadow .15s ease}
+.button:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(22,42,102,.28)}
+.button-whatsapp{background:linear-gradient(135deg,#16a34a,#15803d)}
+.recados-list li{border-left:6px solid var(--dourado);border-radius:1rem;box-shadow:0 12px 30px rgba(22,42,102,.10);padding:1.2rem 1.4rem}
+.sobre-grid img{border-radius:1.2rem;box-shadow:0 20px 44px rgba(22,42,102,.20)}
+.depoimentos-grid blockquote{border:0;border-top:5px solid var(--dourado);border-radius:1rem;box-shadow:0 14px 34px rgba(22,42,102,.12);padding:1.5rem}
+details{border-radius:1rem;box-shadow:0 8px 22px rgba(22,42,102,.08);padding:1rem 1.2rem}
+form{border:0;border-top:6px solid var(--dourado);border-radius:1.2rem;box-shadow:0 20px 48px rgba(22,42,102,.16);padding:2rem}
+input[type=text],input[type=email],input[type=tel],textarea,select{border-radius:.7rem;background:#fbfdff}
+button[type=submit]{border-radius:999px;padding:.9rem 1.7rem;background:linear-gradient(135deg,#2563eb,var(--azul-escuro));box-shadow:0 12px 26px rgba(22,42,102,.25)}
+.site-footer{background:linear-gradient(135deg,#101f4d,var(--azul));border-top:4px solid var(--dourado);padding:2.6rem 0}
+@media(max-width:700px){.hero{padding:3rem 0}.hero h1{font-size:2.1rem}main section{padding:2.4rem 0}}
+@media (prefers-reduced-motion: reduce){.button{transition:none}.button:hover{transform:none}}
