@@ -54,3 +54,9 @@ details{border:1px solid var(--borda);border-radius:.5rem;padding:.8rem 1rem;mar
 details summary{cursor:pointer;font-weight:700;color:var(--azul)}
 select{width:100%;padding:.7rem;border:2px solid #9ca3af;border-radius:.4rem;font:inherit}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero-foto{width:100%;max-width:420px;height:auto;border-radius:1rem;box-shadow:0 18px 40px rgba(0,0,0,.35);justify-self:end}
+.hero-destaques{font-size:1.05rem}
+.sobre-texto{max-width:760px}
+@media(max-width:700px){.hero-grid{grid-template-columns:1fr}.hero-foto{justify-self:start;max-width:340px}}
